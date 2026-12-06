@@ -18,3 +18,7 @@ Ship a monetized Manifest V3 Chrome Extension in an afternoon instead of spendin
 - src/content/contentScript.ts — Active DOM context bridge
 
 **[Download Full Starter Kit ( on Gumroad)](https://datphantom.gumroad.com/l/mv3-paid-extension-starter)**
+
+
+## Anti-Tamper Upgrade (v1.1 — Stateless Cloudflare Worker + WebCrypto ECDSA P-256)
+Now includes cloudflare-worker/license-signer.ts (/mo, zero DB) + src/shared/ecdsaLicenseGate.ts (crypto.subtle.verify with NIST P-256 public JWK + installId binding + device activation cap) so editing chrome.storage.sync in Service Worker DevTools fails cryptographic verification immediately.
